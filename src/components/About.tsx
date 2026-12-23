@@ -5,16 +5,16 @@ const About = () => {
   const focusAreas = [
     {
       icon: Shield,
-      title: 'Cybersecurity Analyst Track',
+      title: 'Security Track',
       desc: 'SOC operations, vulnerability assessment, threat analysis, network security, and structured risk reporting.',
-      points: ['AIIPLTech Security+ / PenTest+ training', 'Elevate Labs internship', 'Wireshark and Python security scripting'],
+      points: ['Elevate Labs cybersecurity internship (Jan-Apr 2026)', 'AIIPLTech Security+ / PenTest+ training', 'Wireshark, Python scripting, OWASP Top 10'],
       color: 'var(--c-accent)',
     },
     {
       icon: Code2,
       title: 'Full Stack Product Track',
-      desc: 'MERN stack (React, Node.js, Express, MongoDB), Redis, AWS, ERP/CRM systems, React Native, Expo, Supabase, REST APIs, MySQL, OAuth 2.0, JWT, RBAC, and payment workflows.',
-      points: ['DataCircles Technology internship', 'LOQIT web app + Android APK', 'E-Guruji booking platform'],
+      desc: 'React Native (Expo), MERN stack (React, Node.js, Express, MongoDB), Supabase, REST APIs, MySQL, AWS, Docker, CI/CD, OAuth 2.0, JWT, RBAC, and Razorpay payment workflows.',
+      points: ['DataCircles Technology internship', 'LOQIT Android app + police portal', 'VighnaTech hotel check-in system', 'E-Guruji booking platform'],
       color: 'var(--c-accent-2)',
     },
   ];
@@ -22,9 +22,9 @@ const About = () => {
   const quickFacts = [
     { icon: MapPin, label: 'Mumbai, Maharashtra' },
     { icon: Trophy, label: 'Top 5% globally on TryHackMe' },
-    { icon: BriefcaseBusiness, label: 'Full Stack Intern @ DataCircles Technology' },
+    { icon: BriefcaseBusiness, label: 'Junior Software Engineer Intern @ DataCircles' },
+    { icon: BriefcaseBusiness, label: 'Founder, VighnaTech' },
     { icon: GraduationCap, label: 'B.E. AI & Data Science, 2027' },
-    { icon: Users, label: 'Tech Lead, 5-member team @ DataCircles' },
     { icon: Users, label: 'CSI Treasurer, college chapter' },
     { icon: Languages, label: 'English, Marathi, Hindi' },
   ];
@@ -41,7 +41,7 @@ const About = () => {
             </h2>
           </div>
           <p className="section-desc">
-            Aspiring Cybersecurity Analyst and Full Stack Developer focused on secure, scalable, user-centric web and mobile applications.
+            Mobile and full-stack developer building secure, scalable web and Android applications, with a cybersecurity background.
           </p>
         </div>
 
@@ -55,7 +55,7 @@ const About = () => {
                 <p className="section-label mb-3">Profile Snapshot</p>
                 <h3 className="about-profile-title">Rohit Ramesh Zore</h3>
                 <p className="mt-3 text-sm leading-6 text-[var(--c-text-muted)] md:text-base">
-                  B.E. AI & Data Science student currently a Full Stack Developer and Tech Lead of a 5-member developer team at DataCircles Technology, with 2 production-grade applications, a 4-month cybersecurity internship, and active instructor-led Security+ and PenTest+ training.
+                  B.E. AI & Data Science student and Junior Software Engineer Intern at DataCircles Technology, and Founder of VighnaTech. I built LOQIT, an Android app that tracks lost phones over BLE and reports locations to a secure backend, plus a live tracking portal for police. I also completed a 4-month cybersecurity internship.
                 </p>
               </div>
             </div>

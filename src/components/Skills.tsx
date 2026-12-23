@@ -21,7 +21,7 @@ const Skills = () => {
       color: 'var(--c-accent-2)',
       items: [
         { icon: Braces, name: 'JavaScript / UI', detail: 'ES6+, HTML5, CSS3, responsive UI' },
-        { icon: Smartphone, name: 'React Native', detail: 'Expo web and Android APK' },
+        { icon: Smartphone, name: 'React Native', detail: 'Expo, Android APK builds, BLE scanning & binding' },
         { icon: Server, name: 'Node.js / Express', detail: 'REST APIs, MERN stack backend' },
         { icon: Database, name: 'Databases', detail: 'MongoDB, MySQL, Supabase PostgreSQL, Redis caching' },
       ],
@@ -34,8 +34,8 @@ const Skills = () => {
       items: [
         { icon: Terminal, name: 'Python / Linux', detail: 'scripting, automation, Ubuntu' },
         { icon: GitBranch, name: 'Tools', detail: 'Git, GitHub, Expo, Razorpay' },
-        { icon: Cloud, name: 'AWS', detail: 'cloud deployment and hosting' },
-        { icon: Building2, name: 'ERP / CRM', detail: 'ERP and CRM business systems' },
+        { icon: Cloud, name: 'Cloud & DevOps', detail: 'AWS (S3, EC2, IAM), Docker, CI/CD, VPS' },
+        { icon: Building2, name: 'AI / MCP', detail: 'MCP servers, LLM tool calling' },
       ],
     },
   ];
@@ -60,7 +60,7 @@ const Skills = () => {
             </h2>
           </div>
           <p className="section-desc">
-            The stack from my resumes: secure full-stack development, analyst-style assessment work, database ownership, authentication, and practical tooling.
+            Mobile and full-stack development, secure backends, authentication, cloud and CI/CD, plus hands-on security assessment work.
           </p>
         </div>
 

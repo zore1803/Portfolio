@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowUpRight, Bluetooth, Briefcase, Github, Globe, Shield, Workflow } from 'lucide-react';
+import { ArrowUpRight, Bluetooth, Briefcase, Building2, Github, Globe, Shield, Workflow } from 'lucide-react';
 
 const Projects = () => {
   const [selectedId, setSelectedId] = useState(1);
@@ -8,9 +8,9 @@ const Projects = () => {
     {
       id: 1,
       title: 'LOQIT',
-      subtitle: 'Full Stack Anti-Theft Platform',
+      subtitle: 'Lost Phone Tracking Platform (Android + Web + Police Portal)',
       description:
-        'A cross-platform security product with a web app, Android APK, BLE device binding, OAuth 2.0/JWT authentication, RBAC, Supabase PostgreSQL, encrypted APIs, and a Law Enforcement Command Center with GIS-based real-time tracking.',
+        'An Android app (React Native/Expo) where owners register a phone against a unique ID tied to its IMEI/SIM and mark it lost from a web portal. BLE tracking with a crowd-sourced fallback: other LOQIT users\' phones detect a lost device nearby and report its location. BLE hardware-identity binding through a cryptographic trust chain stops spoofing and cloning. A police admin portal gives GIS-based real-time tracking, incident logging and sub-second REST sync, secured with OAuth 2.0/JWT, RBAC across 3 roles, encrypted APIs and input validation.',
       tech: ['React Native', 'Expo', 'Supabase', 'PostgreSQL', 'REST APIs', 'RBAC'],
       github: 'https://github.com/zore1803',
       live: 'https://loqit-psi.vercel.app/',
@@ -24,7 +24,7 @@ const Projects = () => {
       title: 'DataCircles CRM',
       subtitle: 'Live CRM & Client Portal',
       description:
-        "DataCircles Technology's production MERN CRM and Client Portal, live at app.datacircles.in. I work across front-end and backend modules on admin and client features: package purchasing, Razorpay payments, invoice generation, project tracking with Kanban and Gantt timelines, document management, and meeting scheduling, secured with role-based auth and JWT.",
+        "DataCircles Technology's production MERN CRM and Client Portal, live at app.datacircles.in. I work across front-end and backend modules: package purchasing, the billing module (Razorpay payments, invoice generation, GST e-invoicing), Kanban and Gantt project tracking, documents and meetings, secured with JWT role-based auth. Purchases run through the backend: it creates the Razorpay order, verifies the payment and updates MongoDB. Client data is isolated by checking role and organisation on the server and scoping every query by organisation. Recent work: invoice and quotation PDF templates, a super-admin console, multi-organisation accounts and audit-driven security fixes. Releases deploy through GitHub Actions to a Hostinger VPS.",
       tech: ['React', 'Vite', 'Node.js', 'Express', 'MongoDB', 'Razorpay', 'JWT'],
       live: 'https://app.datacircles.in',
       period: 'Jun 2026 - Present',
@@ -32,12 +32,23 @@ const Projects = () => {
       accent: 'var(--c-accent-3)',
     },
     {
+      id: 6,
+      title: 'VighnaTech Check-in',
+      subtitle: 'Hotel Guest Check-in & Police Reporting',
+      description:
+        "VighnaTech's first product: a hotel guest check-in and foreign-guest police reporting system, deployed on Hostinger. VighnaTech is the software services startup I founded to build custom web software (CRM, hotel and restaurant systems) for small businesses.",
+      tech: ['Web App', 'Node.js', 'Hostinger', 'Police Reporting'],
+      period: 'Dec 2026 - Present',
+      icon: Building2,
+      accent: 'var(--c-violet)',
+    },
+    {
       id: 2,
       title: 'E-Guruji',
       subtitle: 'Full Stack Puja Booking Platform',
       description:
-        'A multi-role service booking web app built from scratch with user, priest, and admin roles, JWT authentication, RBAC, Razorpay payment validation, admin management, and normalized MySQL tables for users, priests, services, bookings, and payments.',
-      tech: ['JavaScript', 'HTML5', 'CSS3', 'JWT', 'Razorpay', 'MySQL'],
+        'A puja booking platform connecting customers and pandits, with customer, pandit and admin roles. Built with React, TypeScript and Vite on a Supabase backend: Postgres with 7 tables, Supabase Auth, row-level security (role checks through a SECURITY DEFINER function) and 3 Deno Edge Functions. Includes LiveKit live streams and a manual UPI QR payment flow where bookings wait for payment verification.',
+      tech: ['React', 'TypeScript', 'Vite', 'Tailwind', 'Supabase', 'RLS', 'LiveKit'],
       github: 'https://github.com/zore1803/guruji-pooja-seva-portal',
       live: 'https://seva-profile-scribe.vercel.app/',
       period: 'Sep - Oct 2024',

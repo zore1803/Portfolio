@@ -14,9 +14,9 @@ const Hero = () => {
   };
 
   const heroCards = [
-    { title: 'DataCircles', text: 'Full Stack Intern building a MERN CRM and client portal', icon: Server, status: 'Jun 2026-now' },
-    { title: 'LOQIT', text: 'Web app + Android APK security product', icon: Wifi, status: 'Oct 2025-now' },
-    { title: 'AIIPLTech', text: 'Security+ and PenTest+ instructor-led training', icon: Terminal, status: 'May 2026-now' },
+    { title: 'DataCircles', text: 'Junior Software Engineer Intern on a production MERN CRM and client portal', icon: Server, status: 'Jun 2026-now' },
+    { title: 'LOQIT', text: 'Android app + web + police portal for tracking lost phones over BLE', icon: Wifi, status: 'Oct 2025-now' },
+    { title: 'VighnaTech', text: 'Founder, building a hotel guest check-in and police reporting system', icon: Terminal, status: 'Dec 2026-now' },
     { title: 'TryHackMe', text: 'Top 5% globally across 100+ rooms', icon: Radar, status: '77+ hrs' },
   ];
 
@@ -36,7 +36,7 @@ const Hero = () => {
         <div>
           <p className="mb-5 text-sm font-black uppercase tracking-[0.18em] text-[var(--c-text)]">
             ROHIT ZORE <span className="text-[var(--c-accent-2)]">//</span>{' '}
-            <span className="text-[var(--c-text-muted)]">Cybersecurity Analyst & Full Stack Developer</span>
+            <span className="text-[var(--c-text-muted)]">Full Stack & Mobile Developer</span>
           </p>
 
           <motion.div
@@ -50,7 +50,7 @@ const Hero = () => {
           </motion.div>
 
           <p className="mt-5 max-w-xl text-base leading-7 text-[var(--c-text-muted)] md:text-lg">
-            B.E. AI & Data Science student building secure full-stack products. I work across React Native, Supabase, REST APIs, OAuth/JWT, RBAC, vulnerability assessment, and network security labs.
+            Mobile and full-stack developer who built LOQIT, an Android app that tracks lost phones over BLE with a live police portal. I work across React Native (Expo), Node.js, Supabase, React, REST APIs, OAuth/JWT and RBAC, with a security-first mindset. Founder of VighnaTech.
           </p>
 
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">
@@ -97,12 +97,12 @@ const Hero = () => {
             </div>
             <div className="hero-term-body">
               <p><span className="ht-prompt">$</span> whoami</p>
-              <p className="ht-out">cybersecurity-analyst // full-stack-dev</p>
+              <p className="ht-out">mobile-dev // full-stack // founder</p>
               <p><span className="ht-prompt">$</span> stack --core</p>
               <p className="ht-out">React Native · Supabase · Node · REST</p>
               <p><span className="ht-prompt">$</span> status</p>
               <p className="ht-out ht-live-line">
-                <span className="ht-live" /> building LOQIT &amp; DataCircles CRM
+                <span className="ht-live" /> building LOQIT, VighnaTech &amp; DataCircles CRM
               </p>
             </div>
           </div>
@@ -129,7 +129,7 @@ const Hero = () => {
             </div>
 
             <p className="mt-2.5 text-sm leading-5 text-[var(--c-text-muted)]">
-              Web app + Android APK for device recovery — BLE proximity, GIS tracking, and secure user workflows.
+              Android app + web + police portal for lost-phone recovery — BLE tracking, crowd-sourced location reports, and GIS-based live tracking.
             </p>
 
             <div className="mt-3 flex flex-wrap gap-2">

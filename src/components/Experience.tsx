@@ -4,15 +4,27 @@ import { BookOpen, Briefcase, Code2, GraduationCap, ShieldCheck } from 'lucide-r
 const Experience = () => {
   const timeline = [
     {
-      role: 'Full Stack Developer Intern',
+      role: 'Founder',
+      company: 'VighnaTech, Mumbai',
+      period: 'Dec 2026 - Present',
+      details: [
+        'Founded a software services startup building custom web software (CRM, hotel and restaurant systems) for small businesses.',
+        'Lead product development, tech stack and client outreach.',
+        'Building our first product: a hotel guest check-in and foreign-guest police reporting system, deployed on Hostinger.',
+      ],
+      color: 'var(--c-accent-2)',
+    },
+    {
+      role: 'Junior Software Engineer Intern',
       company: 'DataCircles Technology, Thane',
       period: 'Jun 2026 - Present',
       details: [
-        "Contributing to DataCircles' production MERN CRM and Client Portal across front-end (React + Vite) and backend (Node.js/Express) modules, deployed live at thecopperstudio.com and app.datacircles.in.",
-        'Working with role-based authentication, JWT, and MongoDB schema design in a production codebase.',
-        'Collaborating on package purchasing, Razorpay payments, invoicing, Kanban/Gantt project tracking, document management, and meeting scheduling.',
-        'Tech Lead of a 5-member developer team, guiding development on the platform.',
-        'Helped resolve production deployment, database persistence, and synchronization challenges.',
+        "Contributing to DataCircles' production MERN CRM and Client Portal across front-end (React + Vite) and backend (Node.js/Express) modules, live at app.datacircles.in.",
+        'Part of a two-developer team. Built and reworked invoice and quotation PDF templates, with preview and print rendered from the backend PDF so they match the download.',
+        'Built super-admin console features: email-OTP login with revocable sessions, customer and payment insights, subscription analytics (MRR/ARR) and a settings hub.',
+        'Fixed a billing bug where stale Razorpay data returned 401 and blocked new purchases on expired subscriptions.',
+        'Fixed security issues found in an audit: pinned JWT algorithms, IP-based rate limiting, organisation-scoped bulk deletes and email/SMS sends, and OTP guess limits, with regression tests.',
+        'Also added multi-organisation accounts, Kanban Won/Lost stages and mobile layouts. Releases ship through GitHub Actions to a Hostinger VPS.',
       ],
       color: 'var(--c-accent-3)',
     },
@@ -25,6 +37,17 @@ const Experience = () => {
         'Learning CIA Triad, attack surfaces, security controls, social engineering indicators, and mitigation strategies.',
       ],
       color: 'var(--c-violet)',
+    },
+    {
+      role: 'Cybersecurity Intern',
+      company: 'Elevate Labs',
+      period: 'Jan 2026 - Apr 2026',
+      details: [
+        'Ran vulnerability assessments on systems and network configurations (weak credentials, open ports, improper access controls).',
+        'Analyzed live traffic in Wireshark; built a Python vulnerability scanner and keylogger for authorized testing.',
+        'Documented findings with High/Medium/Low risk ratings and remediation steps.',
+      ],
+      color: 'var(--c-accent)',
     },
     {
       role: 'Mathematics & Chemistry Tutor',
@@ -49,7 +72,7 @@ const Experience = () => {
     },
   ];
 
-  const roleIcons = [Code2, GraduationCap, BookOpen, ShieldCheck];
+  const roleIcons = [Briefcase, Code2, GraduationCap, ShieldCheck, BookOpen, ShieldCheck];
 
   return (
     <section id="career" className="section-wrap">
@@ -58,7 +81,7 @@ const Experience = () => {
           <div>
             <p className="section-label mb-4">Experience</p>
             <h2 className="section-heading">
-              Training & <span className="gradient-text">Practice</span>
+              Experience & <span className="gradient-text">Practice</span>
             </h2>
           </div>
           <p className="section-desc lg:justify-self-end">
@@ -66,7 +89,7 @@ const Experience = () => {
           </p>
         </div>
 
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {timeline.map((item, index) => {
             const RoleIcon = roleIcons[index] ?? Briefcase;
             return (

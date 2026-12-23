@@ -14,7 +14,7 @@ const Footer = () => {
           <div>
             <p className="font-display text-lg font-black uppercase leading-none text-[var(--c-text)]">Rohit Zore</p>
             <p className="mt-1 text-xs font-bold uppercase tracking-widest text-[var(--c-text-muted)]">
-              Secure apps // Cyber security // Mumbai
+              Mobile & full stack // Secure apps // Mumbai
             </p>
           </div>
         </div>
